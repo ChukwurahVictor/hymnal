@@ -23,6 +23,6 @@
     "jsonwebtoken": "^8.5.1",
     "mongoose": "^6.13.12",
     "morgan": "^1.10.0",
-    "nodemon": "^2.0.2"
+    "nodemon": "^2.0.22"
   }
 }
