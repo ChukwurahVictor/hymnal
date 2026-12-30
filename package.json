@@ -21,7 +21,7 @@
     "express": "^4.17.1",
     "express-formidable": "^1.2.0",
     "jsonwebtoken": "^8.5.1",
-    "mongoose": "^6.13.12",
+    "mongoose": "^9.13.4",
     "morgan": "^1.10.0",
     "nodemon": "^2.0.2"
   }
